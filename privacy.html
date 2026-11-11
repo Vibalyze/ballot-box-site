@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy &mdash; Ballot Box</title>
-<meta name="description" content="Privacy policy for the Ballot Box mobile game. The app collects nothing and sends nothing off the device.">
+<meta name="description" content="Privacy policy for the Ballot Box mobile game: no personal data, anonymous usage statistics you can switch off, and messages you choose to send.">
 <style>
   :root {
     color-scheme: light;
@@ -70,35 +70,101 @@
   <header>
     <h1>Privacy policy</h1>
   </header>
-  <p class="meta">Ballot Box for iOS and Android &middot; Last updated 29 October 2026</p>
+  <p class="meta">Ballot Box for iOS and Android &middot; Last updated 11 November 2026 (anonymous statistics and &ldquo;Write to us&rdquo; added)</p>
+  <p class="meta">Publisher: Vibalyze O&Uuml;, J&auml;rvevana tee 9, 11314 Tallinn, Estonia (registry code 17240903) &middot; Contact: <a href="mailto:vibalyze@zohomail.eu">vibalyze@zohomail.eu</a></p>
 
   <div class="lede">
-    <p><strong>Ballot Box does not collect any data about you.</strong> It has
-    no account system, no servers, and no code that sends anything anywhere.
-    Your career is saved as one small file on your own phone, and that is the
-    only place it exists.</p>
+    <p><strong>Ballot Box collects no personal data.</strong> It has no
+    accounts and no ads, it never asks who you are, and your career is saved
+    on your own phone. From version 1.1.1 it sends a few anonymous usage
+    statistics so we can see which parts of the game work, and you can
+    switch them off in the game&rsquo;s settings. If you write to us from
+    the game, we receive your message.</p>
   </div>
 
   <h2>Who we are</h2>
 
-  <p>Ballot Box is made and published by Vibalyze O&Uuml;. Because the app
-  collects no personal data, we are not the controller of any personal data
-  through it. You can reach us at
+  <p>Ballot Box is made and published by Vibalyze O&Uuml;, J&auml;rvevana
+  tee 9, 11314 Tallinn, Estonia (registry code 17240903). Vibalyze O&Uuml; is
+  the controller for the anonymous statistics and the messages described
+  below. You can reach us at
   <a href="mailto:vibalyze@zohomail.eu">vibalyze@zohomail.eu</a>.</p>
 
-  <h2>What we collect</h2>
+  <h2>What the game sends (version 1.1.1 and later)</h2>
 
-  <p>Nothing. The app contains no analytics service, no advertising libraries,
-  no crash reporting service, no in-app purchase libraries and no social or
-  sign-in integrations. It does not ask for your email address, your contacts,
-  your location, your photos, your microphone or your camera. It does not read
-  your advertising identifier or any other device identifier.</p>
+  <p><strong>Anonymous usage statistics.</strong> The game sends short
+  gameplay events to our own server, for example &ldquo;career
+  started&rdquo;, &ldquo;question answered: option two&rdquo;,
+  &ldquo;election won by 4 points&rdquo; or &ldquo;career ended at 64 as
+  Prime Minister&rdquo;. Each event holds numbers and fixed labels chosen by
+  the game (such as the id of the question and of the option you tapped),
+  plus the app version, the operating system and its version, your
+  phone&rsquo;s language and time zone offset, and the country of the
+  connection.</p>
 
-  <p>The app has no networking code of its own. On Android its manifest does
-  not request the <code>INTERNET</code> permission. The only system features it uses are
-  the one that tells it where its own private storage folder is, so it can
-  write your save file there, and the system&rsquo;s own &ldquo;rate this
-  app&rdquo; prompt, described below.</p>
+  <ul>
+    <li>Events are tied only to a random install ID made on your phone (and a
+    random ID per session). It is not your name, not your Apple or Google
+    account, not a device identifier and not the advertising identifier. A
+    new random ID replaces it after 13 months.</li>
+    <li>The name you type for your candidate or an heir, and anything else you
+    type, are never part of an event.</li>
+    <li>The parties in the game are invented. Which one you join and how you
+    vote in the game are sent only as anonymous game labels, to see how the
+    game plays; they are never used to infer or record your real political
+    opinions.</li>
+    <li>The server derives the country from the connection; it never stores
+    or logs your IP address.</li>
+    <li>Raw events are deleted after 120 days. Daily totals that hold no IDs
+    are kept for 25 months.</li>
+    <li>Offline, events wait on the phone (at most 1,000) and are sent later.
+    The game works fully without a connection.</li>
+    <li><strong>Turn it off</strong> any time: on the start screen, tap
+    Settings and switch off &ldquo;Share anonymous stats&rdquo; (in French,
+    &ldquo;Stats anonymes&rdquo;). Off deletes the events still waiting and
+    nothing more is sent.</li>
+  </ul>
+
+  <p><strong>Anonymous error reports.</strong> If the game hits a software
+  error, it sends an &ldquo;error&rdquo; event with the kind of error, a
+  short fingerprint, and the names of the game&rsquo;s own code files and
+  lines where it happened, so we can find and fix the bug. The error&rsquo;s
+  message is never sent (it could contain something you typed), and nor is
+  anything else from your phone. These reports go through the same anonymous
+  statistics, with the same install ID, retention and off switch.</p>
+
+  <p><strong>Purchases.</strong> If in-app purchases are offered and you buy
+  something, the statistics note which product it was, its price and
+  currency. The payment itself is handled entirely by Apple or Google; we
+  never see your payment details or your account.</p>
+
+  <p><strong>Where the install came from (iPhone only).</strong> On first
+  launch the game asks Apple&rsquo;s AdServices framework for a token and
+  sends it to our server once, so we can learn whether the install came from
+  an Apple Search Ads campaign (campaign, ad group and keyword, the country
+  and the date). This is Apple&rsquo;s privacy-preserving attribution: it
+  contains no advertising identifier and nothing about you, it is not
+  tracking, and the game shows no tracking prompt. If statistics are off,
+  nothing is sent.</p>
+
+  <p><strong>&ldquo;Write to us&rdquo;.</strong> If you send us a message from
+  the game&rsquo;s settings, we receive the message, its type (bug, idea or
+  other), the app and system details above, the install ID (so we can match
+  a bug to what happened), and your email address only if you choose to give
+  one so we can reply. Messages are kept for 24 months. This works even when
+  statistics are off, because you send it on purpose.</p>
+
+  <p>Our server runs on Cloudflare, with the database in the European Union.
+  Cloudflare processes the data for us as a service provider. We do not sell
+  data, share it with advertisers or data brokers, or use it to track you
+  across other apps or websites.</p>
+
+  <h2>What we never collect</h2>
+
+  <p>No name, no contacts, no location, no photos, no microphone, no camera,
+  no advertising identifier and no device identifier. The game contains no
+  advertising libraries, no third-party crash reporting service and no social
+  or sign-in integrations. Versions up to 1.1.0 send nothing at all.</p>
 
   <h2>What the app stores on your device</h2>
 
@@ -120,11 +186,14 @@
 
   <p>That is all of it. There are no statistics in the file, no timestamps, no
   device information and no identifiers. It is plain readable JSON and you can
-  open it with any text editor. None of it is transmitted.</p>
+  open it with any text editor. The save itself is never transmitted.</p>
 
   <p>The name you type is treated as a character name, not as your name. It is
   never sent anywhere and never shown to anyone else, because there is nobody
   else in the app.</p>
+
+  <p>Small files in the app&rsquo;s support folder hold the random install
+  ID, your statistics on/off choice and the events waiting to be sent.</p>
 
   <p>A second, even smaller file, <code>review.json</code>, records only when
   the game last offered the rating prompt, so that it does not ask too often.
@@ -132,7 +201,7 @@
 
   <p>The game&rsquo;s content &mdash; every event, every line of writing
   &mdash; ships inside the app as a bundled file. Nothing is downloaded at
-  runtime, so there is no request to a content server and nothing to log.</p>
+  runtime.</p>
 
   <h3>Device backups</h3>
 
@@ -159,35 +228,29 @@
   game. They are not other people and they are never presented as other
   people. The entire game works with the phone in aeroplane mode.</p>
 
-  <p>If online features are ever added, this page will be updated before they
-  ship and the store listing&rsquo;s privacy answers will be redone to
-  match.</p>
-
   <h2>Advertising, purchases and politics</h2>
 
-  <p>The app contains no advertising and no in-app purchases. There is no ad
-  network in the build, so there is no ad profiling, no App Tracking
-  Transparency prompt and nothing to opt out of. Nothing in the game can be
-  bought, and no outcome can be paid for.</p>
+  <p>The app contains no advertising. There is no ad network in the build, so
+  there is no ad profiling and no App Tracking Transparency prompt. Optional
+  one-time purchases, where offered, only show more of the game&rsquo;s
+  numbers or add starting backgrounds; no outcome can be paid for.</p>
 
   <p>The choices you make in the game &mdash; which party you join, how you
-  vote on its bills &mdash; stay in your save file. They are not a survey,
-  they are not analysed, and they are never used to infer or record your real
-  political opinions. We could not do that if we wanted to: the data never
-  leaves your phone.</p>
+  vote on its bills &mdash; are not a survey. Your save stays on your phone;
+  the anonymous statistics only count which in-game options are taken, and
+  are never used to infer or record your real political opinions.</p>
 
   <h2>Deleting your data</h2>
 
-  <p>Uninstalling Ballot Box deletes the app&rsquo;s documents folder, and with
-  it the save file. There is nothing left on a server, because there is no
-  server.</p>
-
-  <p>Two things to know:</p>
-
   <ul>
+    <li>Deleting the app deletes your save, the install ID and any events
+    still waiting on the phone.</li>
+    <li>Turning statistics off stops all sending at once.</li>
+    <li>To have the statistics and messages from your install deleted from our
+    server, email us. We will help you find your install and erase it.</li>
     <li>Your phone&rsquo;s backup may still hold a copy of the save after you
-    uninstall. Clearing that is done in your device&rsquo;s backup settings,
-    not in the game.</li>
+    delete the app. Clearing that is done in your device&rsquo;s backup
+    settings, not in the game.</li>
     <li>Starting a new career replaces the existing one. There is one save, and
     beginning again overwrites it.</li>
   </ul>
@@ -195,28 +258,26 @@
   <h2>Children</h2>
 
   <p>Ballot Box is intended for players aged 12 and over and is not directed
-  at young children, but little of that matters here: the app collects no
-  personal data from anyone, of any age. There are no ads, no purchases, no
-  chat, no user profiles and no way for one player to see another
-  player&rsquo;s content. Nothing a child types into the game leaves the
-  device.</p>
-
-  <p>We do not knowingly collect personal information from children, because
-  we do not collect personal information at all. If you believe something in
-  the app contradicts this, please write to the address below and we will fix
-  it.</p>
+  at young children. There are no ads, no chat, no user profiles and no way
+  for one player to see another player&rsquo;s content. The anonymous
+  statistics identify no one, of any age. We do not knowingly collect
+  personal information from children; if a child sends us a message with an
+  email address, a parent can ask us to delete it.</p>
 
   <h2>Your rights</h2>
 
-  <p>Data protection law, including the GDPR, gives you rights to access,
-  correct, export and delete personal data held about you. We hold none, so
-  there is nothing for us to hand over or erase. Your save file is yours, on
-  your device, and you can read it with any text editor.</p>
+  <p>If you are in the EU/EEA or UK, the GDPR gives you rights to access,
+  correct, export and delete personal data, to object to its use, and to
+  complain to a supervisory authority (in Estonia, the Andmekaitse
+  Inspektsioon). The statistics are anonymous and we cannot link them to you
+  on our own, but if you give us your install&rsquo;s details or the email
+  you wrote from, we will act on any request. Write to
+  <a href="mailto:vibalyze@zohomail.eu">vibalyze@zohomail.eu</a>.</p>
 
   <h2>Changes to this policy</h2>
 
   <p>If the app starts doing something this page does not describe &mdash;
-  analytics, ads, purchases, cloud save &mdash; this page is updated first,
+  ads, cloud save &mdash; this page is updated first,
   with a new date at the top, and the store privacy forms are updated with it.
   We will not quietly add collection under an old policy.</p>
 
